@@ -1,0 +1,275 @@
+html
+{
+    width: 1200px;
+    margin: auto;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.title
+{
+    display: flex;
+    margin-left: 30px;
+}
+.top-logo
+{
+    margin-right: 30px;
+    margin-left: -90px;
+}
+.search-box
+{
+    width: 550px;
+    height: 40px;
+    border-radius: 15px;
+    border: 2px solid;
+    margin: 20px 20px;
+    border-color: rgb(220, 12, 47);
+}
+.search-box input
+{
+    height: 35px;
+    width: 440px;
+    outline: 0;
+    border: none;
+    font-size: 16px;
+}
+.search-box i 
+{
+    margin-top: 12px;
+}
+.buying button
+{
+    width: 100px;
+    height: 40px;
+    margin-top: 20px;
+    border-color: hotpink;
+    font-size: 25px;
+}
+.hotline
+{
+    margin-left: 80px;
+    margin-right: 20px;
+    margin-top: 10px;
+}
+.menu-top ul {
+    list-style: none;
+    display: flex;
+}
+.menu-top ul img {
+    margin-bottom: 10px;
+}
+/*------------------section-------------*/
+#main-menu{
+    display: flex;
+    list-style: none;
+    text-align: left;
+    margin-left: -80px;
+    background: #ffffff;
+}
+#main-menu li {
+    position: relative;
+    display: block;
+    padding: 0;
+}
+#main-menu li a{
+    display: block;
+    padding: 8px 20px;
+    text-decoration: none;
+}
+#main-menu li:hover a {
+    color: chocolate;
+    transition: ease-in-out 0.3s;
+    background-color: #ffffff;
+}
+#toggle {
+    display: none;
+    text-align: left;
+    padding: 10px;
+    font-size: 20px;
+    cursor: pointer;
+}
+@media screen and (max-width: 1000px) {
+    #main-menu {
+        flex-direction: column;
+        text-align: left;
+    }
+    #toggle {
+        display: block;
+    }
+    nav {
+        display: none;
+    }
+}
+#main-menu ul.sub-menu {
+    display: none;
+    position: absolute;
+    padding: 15px 0px;
+    list-style: none;
+    width: 200px;
+}
+#main-menu li:hover>ul.sub-menu{
+    display: block;
+}
+#main-menu ul.sub-menu a{
+    padding: 8px 15px 8px 15px;
+    left: 0;
+    border-bottom: 1px solid #d46c6c;
+} 
+#main-menu ul.sub- li:hover>a{
+        border-bottom: 1px solid #070606;
+}
+#main-menu ul.sub-menu li:last-child a{
+    border: none;
+}
+#main-menu ul.sub-menu ul.sub-menu {
+    left: 200px;
+    border-bottom: 1px solid #d46c6c;
+    top: -15px;
+}
+.banner
+{
+    margin-left: -40px;
+    background-repeat: no-repeat;
+}
+.icons
+{
+    display: flex;
+    margin-left: -25px;
+    width: 1200px;
+    margin-top: 30px;
+}
+.control
+{
+    text-align: left;
+    width: 400px;
+}
+
+.ship1
+{
+    margin-left: 110px;
+    margin-top: -70px;
+}
+.ship2
+{
+     margin-left: 110px;
+}
+.ship3
+{
+    margin-left: 110px;
+    margin-top: -60px;
+}
+.ship4
+{
+    margin-left: 110px;
+}
+.ship5
+{
+    margin-left: 110px;
+    margin-top: -60px;
+}
+.ship6
+{
+    margin-left: 110px;
+}
+h2
+{
+    margin-top: 30px;
+}
+.control1 
+{
+    font-size: 16px;
+    margin-left: -35px;
+}
+.content
+{
+    width: 1200px;
+    display: inline-block;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    list-style-type: none;
+    flex-basis: 650px;
+    margin-top: 30px;
+    margin-right: 0px;
+    margin-left: -70px;
+    padding-top: 15px;
+    padding-right: 10px;
+}
+.content li 
+{
+    box-sizing: border-box;
+    flex-basis: 25%;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+.anh
+{
+    margin-bottom: 10px;
+    text-align: center;
+    max-width: 100%;
+    max-height: auto;
+}
+.img
+{
+    max-width: 100%;
+}
+h4 
+{
+    font-size: 25px;
+}
+.banner1 img
+{
+    margin-left: -42px;
+}
+h3
+{
+    font-size: 25px;
+    padding-top: 30px;
+}
+.control3
+{
+    font-size: 14px;
+}
+.anh1 img
+{
+    max-width: 100%;
+    max-height: auto;
+    margin-left: -48px;
+}
+.anh img
+{
+    max-width: 100%;
+    max-height: auto;
+}
+
+.container3
+{
+    width: 1200px;
+}
+.content3
+{
+    padding: 0;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    list-style: none;
+}
+.content3 li 
+{
+flex-basis: 16%;
+
+}
+.container1
+{
+    background-color: rgb(227, 181, 179);
+}
+.container2 
+{
+    font-size: 28px;
+    padding: 30px 0 20px 0;
+}
+.control2
+{
+    text-transform: uppercase;
+    color: #9b9b9b;
+}
